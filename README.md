@@ -1,9 +1,4 @@
 # Sosyal Medya Yorum Duygu Analizi
-
-**Öğrenci:** Hasan Mum
-**Öğrenci No:** 25380101012
-**Ders:** Yapay Zeka Temelleri — 2025-2026 Bahar Dönemi
-
 ---
 
 > 📢 **Hocam için not:**
